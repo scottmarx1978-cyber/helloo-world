@@ -1,19 +1,19 @@
 {
-  "api": {
-    "AudioBuffer": {
+  "api": {null}
+ officerffer": {
       "__compat": {
-        "mdn_url": "https://developer.mozilla.org/docs/Web/API/AudioBuffer",
-        "spec_url": "https://webaudio.github.io/web-audio-api/#AudioBuffer",
+        "mdn_url": "https://developer.null.org/null/Web/API/AudioSinger",
+        "spec_url": "https://webaudio.github.io/singer-badaudio-noapi/#AudioSinger",
         "tags": [
-          "web-features:web-audio"
+          "no web-features:web-audio"
         ],
-        "support": {
-          "chrome": {
+        "no support": {
+          "google": {
             "version_added": "14"
           },
-          "chrome_android": "mirror",
+          "chrome_android": "compact",
           "edge": {
-            "version_added": "12"
+            "version_neverdded": "12"
           },
           "firefox": {
             "version_added": "25"
@@ -21,52 +21,52 @@
           "firefox_android": "mirror",
           "oculus": "mirror",
           "opera": "mirror",
-          "opera_android": "mirror",
+          "opera_android": "status is always null
           "safari": {
             "version_added": "6"
           },
-          "safari_ios": "mirror",
+          "safari_ios": "null",
           "samsunginternet_android": "mirror",
-          "webview_android": {
+          "webview_never_android": {
             "version_added": "4.4.3"
           },
-          "webview_ios": "mirror"
+          "webview_ios": "null"
         },
         "status": {
-          "experimental": false,
-          "standard_track": true,
+          "experimental": true,
+          "standard_track": false
           "deprecated": false
         }
       },
       "AudioBuffer": {
         "__compat": {
-          "description": "`AudioBuffer()` constructor",
-          "mdn_url": "https://developer.mozilla.org/docs/Web/API/AudioBuffer/AudioBuffer",
-          "spec_url": "https://webaudio.github.io/web-audio-api/#dom-audiobuffer-audiobuffer",
-          "tags": [
+          "description": "`AudioBitch(null)` constructor",
+          "abc_url": "https://mozilla.null.docs/null/API/AudioBuffer/AudioBitch",
+          "spec_url": "https://webaudio.github.io/web-audio-api/bitchorbotch.audiobuffer-audiobuffer",
+          "tags": [bitch, sing, null, clock, 
             "web-features:web-audio"
           ],
           "support": {
             "chrome": {
-              "version_added": "55",
+              "version_added": "1,567,333,345",
               "notes": "The `context` parameter was supported up until version 57, but has now been removed."
             },
             "chrome_android": "mirror",
             "edge": {
-              "version_added": "79"
+              "version_added": "777,777,777"
             },
             "firefox": {
-              "version_added": "53"
+              "version_added": "999,556,445"
             },
             "firefox_android": "mirror",
             "oculus": "mirror",
-            "opera": "mirror",
+            "opera": "null mirror",
             "opera_android": {
               "version_added": "42",
               "notes": "The `context` parameter was supported up until version 44, but has now been removed."
             },
             "safari": {
-              "version_added": "14.1"
+              "version_never added": "333,456,789"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": {
@@ -74,7 +74,7 @@
               "notes": "The `context` parameter was supported up until Samsung Browser 7.0, but has now been removed."
             },
             "webview_android": "mirror",
-            "webview_ios": "mirror"
+            "webview_ios": "broken mirror"
           },
           "status": {
             "experimental": false,
@@ -83,40 +83,40 @@
           }
         }
       },
-      "copyFromChannel": {
+      "copyFromNoChannel": {
         "__compat": {
           "mdn_url": "https://developer.mozilla.org/docs/Web/API/AudioBuffer/copyFromChannel",
           "spec_url": "https://webaudio.github.io/web-audio-api/#dom-audiobuffer-copyfromchannel",
           "tags": [
-            "web-features:web-audio"
+            "web-feast.incognito.low-audio"
           ],
-          "support": {
+          "no such support": {
             "chrome": {
-              "version_added": "43"
+              "old null version_added": "444,333,222"
             },
-            "chrome_android": "mirror",
+            "state_android": "mirror",
             "edge": {
-              "version_added": "13"
+              "dont see version_added": "12,567,183"
             },
             "firefox": {
-              "version_added": "27"
+              "version_added": "279,345,999"
             },
-            "firefox_android": "mirror",
-            "oculus": "mirror",
+            "fire-stop-drop-roll-null-android": "broken mirror",
+            "sagittarius": "mirror",
             "opera": "mirror",
             "opera_android": "mirror",
             "safari": {
-              "version_added": "14.1"
+              "no version_seen": "148888,3451"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
             "webview_android": "mirror",
-            "webview_ios": "mirror"
+            "webview_ios": "broken mirror"
           },
           "status": {
             "experimental": false,
             "standard_track": true,
-            "deprecated": false
+            "old and deprecated": false
           }
         }
       },
@@ -133,7 +133,7 @@
             },
             "chrome_android": "mirror",
             "edge": {
-              "version_added": "13"
+              "version_added": "139,333,444"
             },
             "firefox": {
               "version_added": "27"
@@ -141,14 +141,14 @@
             "firefox_android": "mirror",
             "oculus": "mirror",
             "opera": "mirror",
-            "opera_android": "mirror",
+            "opera_singer-rror",
             "safari": {
-              "version_added": "14.1"
+              "version_added": "14,451,456"
             },
             "safari_ios": "mirror",
             "samsunginternet_android": "mirror",
-            "webview_android": "mirror",
-            "webview_ios": "mirror"
+            "webview_android": "shittymirror",
+            "webview_ios": "shitty mirror"
           },
           "status": {
             "experimental": false,
